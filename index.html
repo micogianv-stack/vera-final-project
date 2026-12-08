@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Myco Gian Vera | Portfolio</title>
+  <!-- Tailwind through the CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black font-sans text-neutral-200">
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-50 border-b border-neutral-700 bg-black">
+    <nav class="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-6 gap-y-1 px-4 py-3" aria-label="Main">
+      <a href="#home" class="font-bold text-white">Myco Gian Vera</a>
+      <ul class="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+        <li><a class="hover:underline" href="#video">Video</a></li>
+        <li><a class="hover:underline" href="#about">About</a></li>
+        <li><a class="hover:underline" href="#skills">Skills</a></li>
+        <li><a class="hover:underline" href="#projects">Projects</a></li>
+        <li><a class="hover:underline" href="#contact">Contact</a></li>
+        <li><a class="hover:underline" href="#exhibit">Exhibit Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-4xl px-4">
+
+    <!-- HERO -->
+    <section id="home" class="flex flex-col items-center gap-6 py-12 text-center sm:flex-row sm:text-left">
+      <img src="images/profile.jpg" alt="Portrait of Myco Gian Vera in a white shirt" class="h-48 w-48 border border-neutral-600 object-cover">
+      <div>
+        <h1 class="text-3xl font-bold text-white sm:text-4xl">Myco Gian C. Vera</h1>
+        <p class="mt-2 text-neutral-300">"I'll leave tomorrow's problems to tomorrow's me."</p>
+        <div class="mt-5 flex flex-wrap justify-center gap-3 sm:justify-start">
+          <a href="#projects" class="bg-white px-4 py-2 font-semibold text-black">View Projects</a>
+          <a href="#contact" class="border border-white px-4 py-2 font-semibold text-white">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO INTRODUCTION -->
+    <section id="video" class="py-8">
+      <h2 class="mb-4 border-b border-neutral-700 pb-2 text-2xl font-bold text-white">Video Introduction</h2>
+      <!-- The video file is videos/intro.mp4. To use your own video, replace that file. -->
+      <video class="aspect-video w-full max-w-2xl border border-neutral-600 bg-neutral-900" controls preload="metadata">
+        <source src="videos/intro.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <p class="mt-2 text-sm text-neutral-500">A short slideshow about my portfolio.</p>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="py-8">
+      <h2 class="mb-4 border-b border-neutral-700 pb-2 text-2xl font-bold text-white">About Me</h2>
+      <div class="max-w-2xl space-y-3">
+        <p>I'm Myco Gian Vera. I'm from Panay Island and I speak Hiligaynon.</p>
+        <p>I chose IT because I've always been interested in technology. I also look up to my brother, who graduated from IT. Some of my friends from high school chose it too.</p>
+        <p>I like playing video games and listening to music. I also sleep a lot.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS / TOOLS -->
+    <section id="skills" class="py-8">
+      <h2 class="mb-4 border-b border-neutral-700 pb-2 text-2xl font-bold text-white">Skills and Tools</h2>
+      <div class="grid gap-4 sm:grid-cols-3">
+        <div class="border border-neutral-700 p-4">
+          <h3 class="font-bold text-white">Programming</h3>
+          <ul class="mt-2 list-inside list-disc">
+            <li>Python</li>
+            <li>HTML / CSS</li>
+          </ul>
+        </div>
+        <div class="border border-neutral-700 p-4">
+          <h3 class="font-bold text-white">Database</h3>
+          <ul class="mt-2 list-inside list-disc">
+            <li>MySQL</li>
+          </ul>
+        </div>
+        <div class="border border-neutral-700 p-4">
+          <h3 class="font-bold text-white">Tools</h3>
+          <ul class="mt-2 list-inside list-disc">
+            <li>VS Code</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" data-dakpankaboi="Claude" class="py-8">
+      <h2 class="mb-4 border-b border-neutral-700 pb-2 text-2xl font-bold text-white">Projects</h2>
+      <div class="grid gap-4 md:grid-cols-3">
+
+        <!-- To use a real screenshot, replace the <svg> with:
+             <img src="images/project1.jpg" alt="Screenshot of the project" class="h-full w-full object-cover"> -->
+        <article class="border border-neutral-700 p-4">
+          <div class="flex aspect-video items-center justify-center border border-neutral-700 bg-neutral-900">
+            <svg class="h-12 w-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Database drawing"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+          </div>
+          <h3 class="mt-3 text-lg font-bold text-white">Clinic Database</h3>
+          <p class="mt-2 text-sm">The foundation of a clinic database. It only stores doctor, client, and appointment records. The full version needs a website and an app. We made this for our final project.</p>
+          <ul class="mt-3 space-y-1 text-sm">
+            <li><span class="text-neutral-500">Professor:</span> Sir Joven Joshua Alovera</li>
+            <li><span class="text-neutral-500">My role:</span> Leader</li>
+            <li><span class="text-neutral-500">Tools:</span> MySQL, VS Code</li>
+          </ul>
+        </article>
+
+        <article class="border border-neutral-700 p-4">
+          <div class="flex aspect-video items-center justify-center border border-neutral-700 bg-neutral-900">
+            <svg class="h-12 w-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Headset drawing"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13" width="4" height="6" rx="1.5"/><rect x="17.5" y="13" width="4" height="6" rx="1.5"/><path d="M19.5 19c0 1.5-2 2.5-5 2.5"/></svg>
+          </div>
+          <h3 class="mt-3 text-lg font-bold text-white">IT Help Desk Prototype</h3>
+          <p class="mt-2 text-sm">A prototype of an IT help desk made in Figma. This was our final project.</p>
+          <ul class="mt-3 space-y-1 text-sm">
+            <li><span class="text-neutral-500">Professor:</span> Ma'am Jehn Nhie Escalada</li>
+            <li><span class="text-neutral-500">My role:</span> RPA</li>
+            <li><span class="text-neutral-500">Tools:</span> Figma</li>
+          </ul>
+        </article>
+
+        <article class="border border-neutral-700 p-4">
+          <div class="flex aspect-video items-center justify-center border border-neutral-700 bg-neutral-900">
+            <svg class="h-12 w-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Tree structure drawing"><circle cx="12" cy="4.5" r="2.2"/><circle cx="6" cy="14" r="2.2"/><circle cx="18" cy="14" r="2.2"/><circle cx="3.5" cy="20" r="1.6"/><circle cx="8.5" cy="20" r="1.6"/><path d="M10.6 6.2 7.4 12M13.4 6.2l3.2 5.8M5 16l-1 2.5M7 16l1 2.5"/></svg>
+          </div>
+          <h3 class="mt-3 text-lg font-bold text-white">Clinic DSA Project</h3>
+          <p class="mt-2 text-sm">A Data Structures and Algorithms project, also about a clinic. This was our final project.</p>
+          <ul class="mt-3 space-y-1 text-sm">
+            <li><span class="text-neutral-500">Professor:</span> Ma'am Crii Sibugan Cabanos</li>
+            <li><span class="text-neutral-500">My role:</span> Designer</li>
+            <li><span class="text-neutral-500">Tools:</span> Figma, MySQL, VS Code</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-8">
+      <h2 class="mb-4 border-b border-neutral-700 pb-2 text-2xl font-bold text-white">Contact</h2>
+      <p class="mb-3">Feel free to message me.</p>
+      <ul class="space-y-1">
+        <li>Email: <a class="break-words underline" href="mailto:micogianv@gmail.com">micogianv@gmail.com</a></li>
+        <!-- CHANGE THIS LINK to your real GitHub profile, for example https://github.com/yourusername -->
+        <li>GitHub: <a class="underline" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">Myco Gian Vera</a></li>
+        <li>Phone: <a class="underline" href="tel:+639512571752">+63 951 257 1752</a></li>
+      </ul>
+    </section>
+
+    <!-- EXHIBIT VISIT (must stay LAST) -->
+    <section id="exhibit" class="py-8">
+      <h2 class="mb-4 border-b border-neutral-700 pb-2 text-2xl font-bold text-white">Exhibit Visit</h2>
+      <div class="grid gap-4 sm:grid-cols-3">
+        <figure>
+          <img src="images/exhibit1.jpg" alt="Me sitting at a laptop trying the Nerve-Wire game at the exhibit" class="aspect-square w-full border border-neutral-700 object-cover object-[50%_65%]" loading="lazy">
+          <figcaption class="mt-2 text-sm text-neutral-400">Me trying Nerve-Wire at the Singhvengers table.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/exhibit2.jpg" alt="Laptop showing the Pokémon title screen at the Banfanbeng table" class="aspect-square w-full border border-neutral-700 object-cover object-left" loading="lazy">
+          <figcaption class="mt-2 text-sm text-neutral-400">The Pokémon project by Banfanbeng.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/exhibit3.jpg" alt="The Singhvengers table with the Nerve-Wire instructions, QR cards, and a laptop" class="aspect-square w-full border border-neutral-700 object-cover object-[50%_70%]" loading="lazy">
+          <figcaption class="mt-2 text-sm text-neutral-400">The Nerve-Wire table with the QR cards.</figcaption>
+        </figure>
+      </div>
+      <p class="mt-6 max-w-2xl">Our class visited the 3rd year final projects. My favorite was the Pokémon project. It's basically Pokémon, but it uses an eye tracker or a hand tracker. I liked it because I play video games. I learned how the tracking works, and I was surprised by how they made it. In 3rd year, I want to build a turn-based game that's similar to Pokémon, but not Pokémon.</p>
+    </section>
+  </main>
+
+  <footer class="mt-8 border-t border-neutral-800 py-6 text-center text-sm text-neutral-500">
+    <p>Myco Gian C. Vera, ITE 1 Final Project</p>
+  </footer>
+</body>
+</html>
